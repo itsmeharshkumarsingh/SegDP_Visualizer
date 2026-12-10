@@ -1,0 +1,12 @@
+{
+  "name": "flat-subsequence-segment-tree-dp-visualizer",
+  "version": "1.0.0",
+  "description": "O(n log n) Coordinate Compressed Segment Tree DP Visualizer",
+  "scripts": {
+    "build": "tsc",
+    "watch": "tsc --watch"
+  },
+  "devDependencies": {
+    "typescript": "^5.7.0"
+  }
+}
